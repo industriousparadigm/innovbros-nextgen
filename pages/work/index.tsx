@@ -10,8 +10,7 @@ export default function HomePage() {
         <div className={styles.pageContent}>
           <div className={styles.itemsGrid}>
             {/* First section */}
-            <Link href="../portfolio">
-            <a className={styles.gridItem}>
+            <Link href="../portfolio" className={styles.gridItem}>
               <h3>Portfolio</h3>
               <div style={{ position: "relative", height: "200px" }}>
                 <Image
@@ -27,12 +26,10 @@ export default function HomePage() {
               <h5>
                 Read more <span>-&gt;</span>
               </h5>
-            </a>
             </Link>
 
             {/* Second section */}
-            <Link href="../blog">
-            <a className={styles.gridItem}>
+            <Link href="../blog" className={styles.gridItem}>
               <h3>Blog</h3>
               <div style={{ position: "relative", height: "200px" }}>
                 <Image
@@ -48,12 +45,10 @@ export default function HomePage() {
               <h5>
                 Read more <span>-&gt;</span>
               </h5>
-            </a>
-          </Link>
+            </Link>
 
             {/* Third section */}
-            <Link href="../toolkit">
-            <a className={styles.gridItem}>
+            <Link href="../toolkit" className={styles.gridItem}>
               <h3>Toolkit</h3>
               <div style={{ position: "relative", height: "200px" }}>
                 <Image
@@ -69,8 +64,7 @@ export default function HomePage() {
               <h5>
                 Read more <span>-&gt;</span>
               </h5>
-            </a>
-          </Link>
+            </Link>
             
           </div>
         </div>
