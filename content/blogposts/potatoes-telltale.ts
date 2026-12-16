@@ -3,7 +3,7 @@ import { WorkItem } from "../types"
 export const potatoesTelltale: WorkItem = {
   title: "Potatoes TellTale",
   author: "The Innovation Brothers",
-  coverImage: "Potatoes-telltale.jpg",
+  coverImage: "potatoes-telltale.jpg",
   description:
     "Potatoes Rise: a history of innovation",
   content: [

@@ -29,7 +29,7 @@ export const Upport15: WorkItem = {
     },
     {
       type: "Image",
-      image: "upport-15-01.jpg",
+      image: "upport-15-01.JPG",
       alt: "Upport portable desk 01",
     },
     {
