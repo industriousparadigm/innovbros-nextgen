@@ -55,6 +55,8 @@ export default function Layout({
                 src="/theinnovationbrothers-logo-trimmy.png"
                 alt="innovbros logo"
                 fill
+                sizes="200px"
+                priority
               />
             </Link>
           </div>

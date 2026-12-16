@@ -18,6 +18,7 @@ export default function HomePage() {
                   src="/idea-lamp-01.png"
                   alt="Idea Lamp"
                   fill
+                  sizes="(min-width: 476px) and (max-width: 700px) 80vw, (max-width: 1700px) 380px, 27vw"
                   style={{ objectFit: "cover" }}
                 />
               </div>
@@ -38,6 +39,7 @@ export default function HomePage() {
                   src="/writing-01.png"
                   alt="Writing"
                   fill
+                  sizes="(min-width: 476px) and (max-width: 700px) 80vw, (max-width: 1700px) 380px, 27vw"
                   style={{ objectFit: "cover" }}
                 />
               </div>
@@ -58,6 +60,7 @@ export default function HomePage() {
                   src="/innov-toolkit-01.png"
                   alt="Toolkit"
                   fill
+                  sizes="(min-width: 476px) and (max-width: 700px) 80vw, (max-width: 1700px) 380px, 27vw"
                   style={{ objectFit: "cover" }}
                 />
               </div>
