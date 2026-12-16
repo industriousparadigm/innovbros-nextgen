@@ -5,7 +5,7 @@ import Link from "next/link";
 
 export default function HomePage() {
   return (
-    <Layout>
+    <Layout title="Toolkit">
       <div className={styles.basicCenter}>
         <div className={styles.pageContent}>
           <div className={styles.itemsGrid}>

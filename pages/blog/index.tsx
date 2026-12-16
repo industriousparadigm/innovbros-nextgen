@@ -8,7 +8,7 @@ import { slugify } from "@/utils/slugify"
 
 export default function Work() {
   return (
-    <Layout>
+    <Layout title="Blog">
       <div className={styles.basicCenter}>
         <div className={styles.pageContent}>
           <div className={styles.itemsGrid}>

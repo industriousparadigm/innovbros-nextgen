@@ -1,21 +1,30 @@
 import Layout from "@/components/layout"
-import { useRouter } from "next/router"
 import styles from "@/styles/Home.module.scss"
 import { workItems } from "@/content/work"
 import { slugify } from "@/utils/slugify"
 import Image from "next/image"
 import Link from "next/link"
+import { GetStaticPaths, GetStaticProps } from "next"
+import { WorkItem as WorkItemType } from "@/content/types"
 
-const WorkItem = () => {
-  const router = useRouter()
-  const { slug } = router.query
+export const getStaticPaths: GetStaticPaths = () => ({
+  paths: workItems.map((item) => ({ params: { slug: slugify(item.title) } })),
+  fallback: false,
+})
 
-  const item = workItems.find((item) => slug === slugify(item.title))
+export const getStaticProps: GetStaticProps = ({ params }) => ({
+  props: {
+    item: workItems.find((item) => params?.slug === slugify(item.title)),
+  },
+})
 
-  if (!item) return <h1>OOPSIE DAISIE</h1>
-
+const WorkItem = ({ item }: { item: WorkItemType }) => {
   return (
-    <Layout>
+    <Layout
+      title={item.title}
+      description={item.description}
+      image={item.coverImage ? `/${item.coverImage}` : undefined}
+    >
       <div className={styles.basicCenter}>
         <div className={styles.pageContent}>
           <h2>{item.title}</h2>

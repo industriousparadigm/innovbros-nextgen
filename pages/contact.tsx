@@ -4,7 +4,7 @@ import ContactForm from "@/components/contact-form"
 
 export default function Contact() {
   return (
-    <Layout>
+    <Layout title="Contact">
       <div className={styles.basicCenter}>
         <div className={styles.pageContent}>
           <p className={styles.description}>
