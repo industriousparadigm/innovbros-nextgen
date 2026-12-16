@@ -55,8 +55,8 @@ const WorkItem = ({ item }: { item: WorkItemType }) => {
                   <div key={i}>
                     {block.url ? (
                       <p className={styles.description}>
-                        <Link href={block.url}>
-                          <a className={styles.description}>{block.text}</a>
+                        <Link href={block.url} className={styles.description}>
+                          {block.text}
                         </Link>
                         </p>
                     ) : (

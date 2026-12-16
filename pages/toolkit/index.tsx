@@ -11,8 +11,7 @@ export default function HomePage() {
           <div className={styles.itemsGrid}>
             
             {/* First section */}
-            <Link href="./toolkit/warmup">
-            <a className={styles.gridItem}>
+            <Link href="./toolkit/warmup" className={styles.gridItem}>
               <h3>Warm-up Energisers</h3>
               <div style={{ position: "relative", height: "200px" }}>
                 <Image
@@ -28,7 +27,6 @@ export default function HomePage() {
               <h5>
                 Read more <span>-&gt;</span>
               </h5>
-            </a>
             </Link>
            
           </div>
