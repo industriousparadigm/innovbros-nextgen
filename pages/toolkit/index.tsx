@@ -19,6 +19,7 @@ export default function HomePage() {
                   src="/warmup-energisers-cover.png"
                   alt="Warm-up Energisers"
                   fill
+                  sizes="(min-width: 476px) and (max-width: 700px) 80vw, (max-width: 1700px) 380px, 27vw"
                   style={{ objectFit: "cover" }}
                 />
               </div>

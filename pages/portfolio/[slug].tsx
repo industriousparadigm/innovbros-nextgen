@@ -39,8 +39,9 @@ const WorkItem = ({ item }: { item: WorkItemType }) => {
                         src={
                           block.image ? `/${block.image}` : "/mystery-box.png"
                         }
-                        alt="Foo"
+                        alt={block.alt ?? item.title}
                         fill
+                        sizes="80vw"
                         style={{ objectFit: "contain" }}
                       />
                     </div>
