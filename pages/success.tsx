@@ -3,7 +3,7 @@ import Layout from "@/components/layout"
 
 export default function Success() {
   return (
-    <Layout>
+    <Layout title="Thank you">
       <div className={styles.basicCenter}>
         <div className={styles.pageContent}>
           <h3>We will be in touch!</h3>

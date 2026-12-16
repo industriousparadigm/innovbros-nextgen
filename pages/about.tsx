@@ -3,7 +3,7 @@ import Layout from "@/components/layout"
 
 export default function About() {
   return (
-    <Layout>
+    <Layout title="About">
       <div className={styles.basicCenter}>
         <div className={styles.pageContent}>
           <p className={styles.description}>
