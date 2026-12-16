@@ -8,8 +8,14 @@ export default function ContactForm() {
       action="/success"
       method="POST"
       data-netlify="true"
+      netlify-honeypot="bot-field"
     >
       <input type="hidden" name="form-name" value="contact" />
+      <p hidden>
+        <label>
+          Don’t fill this out if you’re human: <input name="bot-field" />
+        </label>
+      </p>
       {/* <div className={`${styles.half} ${styles.left} ${styles.cf}`}>
         <input type="email" id="input-email" placeholder="Email address" />
         <input type="text" id="input-subject" placeholder="Subject" />
