@@ -5,6 +5,7 @@
 [build.environment]
   NEXT_PUBLIC_BASE_URL = "/"
   NODE_VERSION = "22"
+  DISABLE_IPX = "true"
 
 [[plugins]]
   package = "@netlify/plugin-nextjs"
